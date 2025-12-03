@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Guía de examen eJPTv2 · Experiencia y consejos de RRV</title>
+  <meta name="description" content="Guía práctica para el eJPTv2: mi experiencia real, recomendaciones, metodología y ruta de preparación para aprobar al primer intento." />
+
+  <meta name="author" content="RRV" />
+  <meta name="robots" content="index, follow" />
+  <meta name="language" content="es" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="RRV · Ruta eJPTv2" />
+  <meta property="og:title" content="Guía de examen eJPTv2 · Experiencia de RRV" />
+  <meta property="og:description" content="Cómo preparé el eJPTv2, qué me funcionó, qué haría distinto y qué te recomiendo para llegar al examen con confianza." />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Guía de examen eJPTv2 · Experiencia de RRV" />
+  <meta name="twitter:description" content="Consejos, ruta y experiencia personal de RRV para superar el eJPTv2." />
+<link rel="icon" type="image/png" href="Logo.PNG" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="main-header">
+    <div class="container header-content">
+      <div class="logo">
+        <a href="index.html">RRV<span class="logo-highlight">/eJPT</span></a>
+      </div>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="ruta.html">Ruta eJPTv2</a></li>
+          <li><a href="laboratorios.html">Laboratorios</a></li>
+          <li><a href="guia-examen.html" class="active">Guía de Examen</a></li>
+          <li><a href="sobre-mi.html">Sobre mí</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content container">
+    <section class="section">
+      <h1>Guía de Examen eJPTv2</h1>
+      <p class="text-muted">
+        Aquí tienes mi experiencia personal, cómo enfoqué la preparación y los consejos que me habría gustado
+        tener antes de enfrentarme al eJPTv2. Esta guía complementa la ruta por módulos y los laboratorios.
+      </p>
+    </section>
+
+    <!-- Mi experiencia y consejos -->
+    <section class="section" id="experiencia-consejos">
+      <h2>Mi experiencia y consejos para el eJPTv2</h2>
+
+      <p>
+        He decidido crear esta web porque yo he estado en vuestra misma situación. Cuando me planteé el eJPTv2,
+        no tenía nada claro. Solo sabía que quería aprobar a la primera, y eso me llevó a investigar, probar y,
+        a veces, ver resultados, y otras veces, no. Era un camino lleno de incertidumbre, de buscar información
+        en mil sitios diferentes, de sentir que me faltaba una guía clara.
+      </p>
+
+      <p>
+        Por eso, he decidido crear este espacio. No es solo un blog, es una especie de ruta guiada para que no
+        tengas que pasar por lo mismo que yo. Aquí encontrarás:
+      </p>
+      <ul>
+        <li>Apuntes claros y concisos para cada módulo del examen.</li>
+        <li>Consejos prácticos basados en mi propia experiencia.</li>
+        <li>Máquinas y laboratorios recomendados para practicar cada concepto, ordenados para que sepas qué hacer y cuándo.</li>
+        <li>Y, sobre todo, una metodología que te ayude a organizar tu estudio y a enfrentarte al examen con confianza.</li>
+      </ul>
+
+      <p>
+        Mi objetivo es que esta web sea el recurso que a mí me hubiera gustado tener cuando empecé. Quiero que te
+        sientas acompañado en este viaje hacia tu primera certificación de pentesting.
+      </p>
+    </section>
+
+    <!-- Qué es el eJPTv2 -->
+    <section class="section">
+      <h2>¿Qué es el eJPTv2?</h2>
+      <p>
+        El eJPTv2, o <strong>eLearn Security Junior Penetration Tester v2</strong>, es una certificación de pentesting de nivel
+        básico que te introduce de lleno en el mundo de la ciberseguridad ofensiva. Tiene un precio de 250&nbsp;$,
+        aunque a veces hay descuentos. Lo bueno es que, una vez lo compras, tienes dos intentos de examen incluidos
+        durante un periodo de 90 días.
+      </p>
+      <p>
+        Lo que más me gusta de este examen es que es <strong>100% práctico y dinámico</strong>. Te dan acceso a una máquina virtual
+        y te enfrentas a una prueba de penetración real. No es un examen teórico de memorizar, es de hacer, de pensar
+        y de aplicar lo que sabes. Según INE, valida las habilidades necesarias para un pentester junior, y mi
+        experiencia me dice que es una base muy sólida.
+      </p>
+      <p>Esta certificación te prepara para áreas como:</p>
+      <ul>
+        <li>IP Routing.</li>
+        <li>Escaneo, enumeración y explotación básica de puertos y servicios.</li>
+        <li>Escalada de privilegios.</li>
+        <li>Pivoting básico y port forwarding.</li>
+        <li>Explotación con Metasploit.</li>
+        <li>Recopilación de información.</li>
+      </ul>
+      <p>
+        El examen tiene <strong>35 preguntas</strong> que debes responder en un máximo de <strong>48 horas</strong>, y necesitas un
+        <strong>70&nbsp;%</strong> para aprobar. Un detalle importante: algunas preguntas tienen resultados dinámicos. Esto significa
+        que si reinicias la máquina virtual, la respuesta podría cambiar. Mi consejo es que, en cuanto encuentres la
+        respuesta a una pregunta dinámica, la respondas en el momento para evitar sorpresas.
+      </p>
+      <p>
+        Puedes encontrar más información actualizada sobre el examen directamente en la web de INE:
+        <a href="https://ine.com" target="_blank" rel="noopener noreferrer">
+          eLearnSecurity Junior Penetration Tester v2 (eJPTv2)
+        </a>.
+      </p>
+    </section>
+
+    <!-- Mi camino hacia el eJPTv2 -->
+    <section class="section">
+      <h2>Mi camino hacia el eJPTv2: ¿Por qué esta certificación?</h2>
+      <p>
+        Como te decía, he pasado muchas horas practicando en entornos de hacking ético. He resuelto máquinas en
+        HackTheBox, TryHackMe y VulnHub, y he participado en CTFs. Todo ese conocimiento estaba ahí, pero sentía
+        que me faltaba una estructura, una forma de validarlo y de demostrar que podía aplicar una metodología real.
+      </p>
+      <p>
+        El eJPTv2 fue la pieza que encajó. Me permitió:
+      </p>
+      <ul>
+        <li><strong>Organizar mi conocimiento:</strong> Me dio un marco de trabajo claro para entender cómo se conectan todas las fases de un pentest.</li>
+        <li><strong>Validar mis habilidades:</strong> Demostrar, de forma práctica, que podía llevar a cabo una prueba de penetración de principio a fin.</li>
+        <li><strong>Prepararme para el siguiente nivel:</strong> Entender la dinámica de los exámenes de certificación prácticos, algo fundamental si, como yo, aspiras a certificaciones más avanzadas en el futuro.</li>
+      </ul>
+      <p>
+        Para mí, esta certificación fue un paso crucial para consolidar mi pasión por la ciberseguridad ofensiva
+        y prepararme para lo que venga después.
+      </p>
+    </section>
+
+    <!-- Preparación: curso oficial, CTFs y tu ruta -->
+    <section class="section">
+      <h2>Preparación para el eJPTv2: Más allá del curso oficial</h2>
+      <p>
+        Existen principalmente dos vías para prepararse, y yo te propongo una tercera, la que a mí me funcionó y que he plasmado en esta web:
+      </p>
+
+      <h3>1. El curso oficial de eJPTv2 de INE (PTSv2)</h3>
+      <p>
+        Este curso viene incluido con el pago del examen y es la base que INE te proporciona. Contiene vídeos y laboratorios prácticos.
+        En mi opinión, es un curso muy completo que cubre desde la recopilación de información hasta la post-explotación.
+        Está en inglés, pero con subtítulos disponibles en español.
+      </p>
+      <p>
+        Lo recomiendo tanto si eres principiante como si ya tienes algo de experiencia, porque te da una base sólida en pentesting,
+        herramientas y metodología. Se divide en 4 módulos principales:
+      </p>
+      <ul>
+        <li><strong>Metodologías de evaluación:</strong> Reconocimiento web, enumeración DNS, Nmap, etc.</li>
+        <li><strong>Auditoría de host y redes:</strong> Enumeración de servicios como SMB, FTP, SSH, HTTP y SQL.</li>
+        <li><strong>Pruebas de penetración en host y redes:</strong> Explotación de vulnerabilidades en Windows y Linux (EternalBlue, WebDAV, SMB con PsExec, WinRM, etc.).</li>
+        <li><strong>Pruebas de penetración en aplicaciones web:</strong> Explotación de SQL injection, XSS y ataques a páginas de acceso.</li>
+      </ul>
+      <p>
+        Es un curso que te prepara muy bien para el examen. Yo mismo lo hice, a pesar de tener experiencia con máquinas de HTB,
+        y el contenido es fácil de seguir. La documentación sobre comandos y herramientas es muy útil durante el examen.
+        Sin duda, te ayuda a dominar los fundamentos del hacking.
+      </p>
+
+      <h3>2. Laboratorios CTF (HackTheBox, TryHackMe, VulnHub, PortSwigger)</h3>
+      <p>
+        Esta es la vía que complementa al curso oficial y que te permite expandir tus conocimientos de forma práctica. Los CTF
+        (Capture The Flag) son desafíos de seguridad donde debes encontrar una "bandera" (una cadena de texto) explotando
+        vulnerabilidades en máquinas virtuales o redes. Es como un videojuego, pero con un propósito educativo.
+      </p>
+      <p>
+        La mayoría de estas plataformas son freemium (excepto VulnHub, que es totalmente gratuita y tiene más de 50 máquinas).
+        Aquí te dejo algunas de las máquinas que a mí me resultaron más útiles para el eJPTv2:
+      </p>
+      <ul>
+        <li><strong>Máquinas de TryHackMe:</strong> Blue, Ice, Blaster, Pentesting Fundamentals, Ignite, Blog, Startup, Chill Hack, Bolt, VulnNet: Internal, ColddBox: Easy.</li>
+        <li><strong>Máquinas de HackTheBox:</strong> Union, Validation, Return, Goodgames.</li>
+        <li><strong>Máquinas de VulnHub:</strong> Dark Hole 1, Dark Hole 2, Symfonos 1, Election 1.</li>
+      </ul>
+
+      <h3>3. Mi Ruta Guiada: Apuntes + Labs + Metodología (esta web)</h3>
+      <p>
+        Esta es la tercera vía, y la que te propongo como la más eficiente. Combina lo mejor del curso oficial con la práctica de los CTF,
+        pero de forma estructurada y en español, con mi toque personal. Aquí no solo te doy una lista de labs, sino que te los ordeno
+        por módulos, te explico cuándo hacerlos y te doy mis propios apuntes y consejos para cada fase.
+      </p>
+      <p>
+        Mi objetivo es que esta ruta sea tu <strong>guía definitiva para el eJPTv2</strong>, unificando la teoría y la práctica de una manera
+        que a mí me hubiera ahorrado muchas horas de búsqueda y frustración.
+      </p>
+    </section>
+
+    <!-- Recomendaciones finales -->
+    <section class="section">
+      <h2>Mis recomendaciones para aprobar el eJPTv2 al primer intento</h2>
+      <ul>
+        <li>
+          <strong>No tengas prisa, ten rutina:</strong> La ciberseguridad al principio abruma. En lugar de querer correr,
+          marca una rutina: un rato cada día o varios bloques a la semana. Tienes 3 meses para el examen; si los aprovechas
+          bien, llegas de sobra. Repite labs, anota lo que haces y acepta que lo normal es atascarse más de una vez.
+        </li>
+        <li>
+          <strong>Contrasta lo que ves con varias herramientas:</strong> No te fíes ciegamente de una sola herramienta.
+          A veces ocultan servicios, fallan o muestran datos que se interpretan mal. Lanza más de una, compara resultados
+          y quédate con una foto clara de la máquina antes de decidir qué hacer.
+        </li>
+        <li>
+          <strong>Aprende a llevarte bien con Metasploit:</strong> No hace falta que todo lo hagas con Metasploit, pero
+          en el eJPTv2 es muy probable que lo necesites. Mi consejo es que practiques lo justo para sentirte fluido: 
+          buscar módulos, configurarlos, lanzar el exploit y manejar la sesión sin perderte.
+        </li>
+        <li>
+          <strong>Quédate con la opción sencilla primero:</strong> Muchas veces, el camino correcto no es el exploit
+          súper rebuscado, sino la vulnerabilidad obvia que ya has visto mil veces. Si tienes varias opciones delante,
+          empieza por la que tenga más sentido y menos complicación. El examen está pensado para que lo resuelvas,
+          no para que te pierdas en cosas exóticas.
+        </li>
+        <li>
+          <strong>La enumeración es tu mejor aliada:</strong> Cada comando que lanzas debería acercarte a entender
+          mejor el sistema. Apunta rutas, usuarios, versiones, servicios… todo. No es un CTF de "encontrar una flag y ya";
+          es un pentest completo, y la información que recojas te va a servir para varias preguntas y para no perderte
+          a mitad del examen.
+        </li>
+        <li>
+          <strong>Construye tu propio material:</strong> Leer reviews y guías (incluida esta) está bien, pero lo que
+          realmente te hace mejorar es crear tus propias notas y tu propio cheatsheet. Al escribir tus comandos y
+          tus pasos, te obligas a entender lo que haces y, el día del examen, tendrás algo que realmente reconoces
+          como tuyo.
+        </li>
+        <li>
+          <strong>Cuida el tiempo y tu cabeza:</strong> Antes de empezar el examen, duerme y come bien. Durante las 48 horas,
+          intenta aislarte lo máximo posible, haz pequeños descansos y no te quedes obsesionado con un único punto
+          más de la cuenta. Lee cada pregunta con calma: a veces, el truco no está en el exploit, sino en interpretar
+          bien lo que te están pidiendo.
+        </li>
+      </ul>
+    </section>
+
+    <!-- CTA a la ruta -->
+    <section class="section cta-section">
+      <div class="cta-box">
+        <h2>¿Listo para pasar de la teoría a la ruta?</h2>
+        <p>
+          Usa esta guía como referencia global, pero recorre la <strong>Ruta eJPTv2 por módulos</strong> para ir construyendo
+          tus habilidades paso a paso.
+        </p>
+        <a href="ruta.html#modulo-0" class="btn primary">Ir al Módulo 0</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> RRV · Ruta eJPTv2</p>
+      <p class="footer-note">
+        Basado en práctica real y labs. No afiliado oficialmente con INE / eLearnSecurity.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

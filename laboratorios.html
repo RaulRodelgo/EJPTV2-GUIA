@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Laboratorios recomendados eJPTv2 · RRV</title>
+  <meta name="description" content="Lista de laboratorios y máquinas recomendadas para preparar el eJPTv2, organizadas por módulo, seleccionadas por RRV." />
+
+  <meta name="author" content="RRV" />
+  <meta name="robots" content="index, follow" />
+  <meta name="language" content="es" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="RRV · Ruta eJPTv2" />
+  <meta property="og:title" content="Laboratorios recomendados para el eJPTv2" />
+  <meta property="og:description" content="TryHackMe, HackTheBox, VulnHub y PortSwigger ordenados por módulos para que sepas qué practicar en cada fase del eJPTv2." />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Laboratorios recomendados para el eJPTv2" />
+  <meta name="twitter:description" content="Máquinas y labs clave para preparar el eJPTv2, elegidos y organizados por RRV." />
+<link rel="icon" type="image/png" href="Logo.PNG" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Ajustes ligeros para tablas dentro de la página de labs */
+    .labs-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+      font-size: 0.9rem;
+    }
+
+    .labs-table thead {
+      background: rgba(15, 23, 42, 0.9);
+    }
+
+    .labs-table th,
+    .labs-table td {
+      padding: 0.55rem 0.6rem;
+      border-bottom: 1px solid rgba(31, 41, 55, 0.9);
+      text-align: left;
+    }
+
+    .labs-table th {
+      font-weight: 600;
+      color: #e5e7eb;
+    }
+
+    .labs-table tr:nth-child(even) td {
+      background: rgba(15, 23, 42, 0.55);
+    }
+
+    .labs-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.1rem 0.45rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      color: #e5e7eb;
+    }
+
+    .tag-thm { background: rgba(16, 185, 129, 0.15); }
+    .tag-htb { background: rgba(59, 130, 246, 0.15); }
+    .tag-vh  { background: rgba(249, 115, 22, 0.15); }
+    .tag-ps  { background: rgba(234, 179, 8, 0.15); }
+
+    .text-muted-small {
+      color: #9ca3af;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="main-header">
+    <div class="container header-content">
+      <div class="logo">
+        <a href="index.html">RRV<span class="logo-highlight">/eJPT</span></a>
+      </div>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="ruta.html">Ruta eJPTv2</a></li>
+          <li><a href="laboratorios.html" class="active">Laboratorios</a></li>
+          <li><a href="guia-examen.html">Guía de Examen</a></li>
+          <li><a href="sobre-mi.html">Sobre mí</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content container">
+    <!-- Intro general -->
+    <section class="section">
+      <h1>Laboratorios recomendados para el eJPTv2</h1>
+      <p class="text-muted">
+        Aquí tienes los laboratorios y máquinas que yo considero más útiles para preparar el eJPTv2, organizados
+        por módulos según la ruta que hemos visto. La idea es que no pierdas tiempo pensando “¿qué hago ahora?”,
+        sino que tengas claro qué practicar en cada fase.
+      </p>
+      <p class="text-muted">
+        No hace falta que los hagas todos para aprobar, pero sí te recomiendo que al menos completes los
+        <strong>imprescindibles</strong> de cada módulo y que no avances si todavía te sientes muy perdido con los conceptos.
+      </p>
+    </section>
+
+    <!-- Índice por módulo -->
+    <section class="section">
+      <h2>Índice de labs por módulo</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <h3><a href="#modulo-1">Módulo 1 – Redes y Sistemas</a></h3>
+          <p>Fundamentos de red y entorno básico.</p>
+        </article>
+        <article class="card">
+          <h3><a href="#modulo-2">Módulo 2 – Nmap y Reconocimiento</a></h3>
+          <p>Escaneo y descubrimiento de servicios.</p>
+        </article>
+        <article class="card">
+          <h3><a href="#modulo-3">Módulo 3 – Enumeración de Servicios</a></h3>
+          <p>SMB, FTP, HTTP, SSH, etc.</p>
+        </article>
+        <article class="card">
+          <h3><a href="#modulo-4">Módulo 4 – Hacking Web</a></h3>
+          <p>Vulnerabilidades web básicas.</p>
+        </article>
+        <article class="card">
+          <h3><a href="#modulo-5">Módulo 5 – Explotación de Servicios</a></h3>
+          <p>Exploits, Metasploit, shells.</p>
+        </article>
+        <article class="card">
+          <h3><a href="#modulo-6">Módulo 6 – Escalada de Privilegios</a></h3>
+          <p>Linux y Windows.</p>
+        </article>
+        <article class="card">
+          <h3><a href="#modulo-7">Módulo 7 – Pivoting y Redes Internas</a></h3>
+          <p>Port forwarding y movimiento lateral.</p>
+        </article>
+      </div>
+      <p class="text-muted-small">
+        Nota: Módulo 0 y Módulo 8 son más teóricos/estratégicos; aquí me centro en los labs prácticos.
+      </p>
+    </section>
+
+    <!-- MÓDULO 1 -->
+    <section class="section" id="modulo-1">
+      <h2>Laboratorios – Módulo 1: Fundamentos de Redes y Sistemas</h2>
+      <p class="text-muted">
+        Objetivo: entender bien el terreno de juego (redes e IPs) y sentirte cómodo moviéndote por Linux y Windows.
+      </p>
+
+      <table class="labs-table">
+        <thead>
+          <tr>
+            <th>Plataforma</th>
+            <th>Lab / Máquina</th>
+            <th>Dificultad aproximada</th>
+            <th>¿Por qué lo recomiendo aquí?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>Pentesting Fundamentals</td>
+            <td>Muy básica</td>
+            <td>Ideal para calentar: conceptos de pentesting, red y metodología de forma muy amigable.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>Introductory Networking</td>
+            <td>Muy básica</td>
+            <td>Refuerza IP, subredes, puertos y servicios básicos. Perfecto para asentar el Módulo 1.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>Linux Fundamentals 1–3</td>
+            <td>Básica</td>
+            <td>Ruta esencial para acostumbrarte a la terminal, permisos, procesos y navegación en Linux.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>Windows Fundamentals 1–3</td>
+            <td>Básica</td>
+            <td>Te da el mínimo que necesitas de Windows para el eJPTv2: servicios, usuarios y entorno.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- MÓDULO 2 -->
+    <section class="section" id="modulo-2">
+      <h2>Laboratorios – Módulo 2: Nmap y Reconocimiento</h2>
+      <p class="text-muted">
+        Objetivo: que Nmap te salga casi automático y sepas leer sus resultados sin pensarlo demasiado.
+      </p>
+
+      <table class="labs-table">
+        <thead>
+          <tr>
+            <th>Plataforma</th>
+            <th>Lab / Máquina</th>
+            <th>Dificultad aproximada</th>
+            <th>¿Por qué aquí?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>Nmap</td>
+            <td>Básica</td>
+            <td>Room específica para aprender y practicar los flags clave de Nmap y distintos tipos de escaneos.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>Network Services</td>
+            <td>Básica</td>
+            <td>Te obliga a identificar servicios con Nmap y a empezar a pensar qué hacer con ellos después.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>Basic Pentesting</td>
+            <td>Fácil</td>
+            <td>Laboratorio clásico donde el primer paso es un buen escaneo. Ideal para conectar Nmap con el resto.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- MÓDULO 3 -->
+    <section class="section" id="modulo-3">
+      <h2>Laboratorios – Módulo 3: Enumeración de Servicios</h2>
+      <p class="text-muted">
+        Objetivo: que cuando veas un servicio abierto sepas qué comandos lanzar y qué estás tratando de encontrar.
+      </p>
+
+      <table class="labs-table">
+        <thead>
+          <tr>
+            <th>Plataforma</th>
+            <th>Lab / Máquina</th>
+            <th>Dificultad aproximada</th>
+            <th>¿Por qué aquí?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>Blue</td>
+            <td>Fácil</td>
+            <td>Perfecta para practicar enumeración de SMB y ver cómo de un servicio sales con un exploit claro.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>Ice</td>
+            <td>Fácil</td>
+            <td>Servicios Windows, enumeración y detección de versiones vulnerables.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>Blaster</td>
+            <td>Fácil</td>
+            <td>Refuerza el flujo: Nmap → enumeración de servicios → identificación de vector de entrada.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>Vulnversity</td>
+            <td>Fácil</td>
+            <td>Buena mezcla de servicios y enumeración para ir encajando todo lo visto hasta ahora.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- MÓDULO 4 -->
+    <section class="section" id="modulo-4">
+      <h2>Laboratorios – Módulo 4: Hacking Web básico</h2>
+      <p class="text-muted">
+        Objetivo: practicar vulnerabilidades web típicas del nivel junior que podrían aparecer en el examen.
+      </p>
+
+      <table class="labs-table">
+        <thead>
+          <tr>
+            <th>Plataforma</th>
+            <th>Lab / Máquina</th>
+            <th>Dificultad aproximada</th>
+            <th>¿Por qué aquí?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="labs-tag tag-ps">PortSwigger</span></td>
+            <td>Labs básicos de SQLi, XSS y autenticación</td>
+            <td>Básica</td>
+            <td>Ejercicios muy dirigidos que van al grano de cada vulnerabilidad, perfectos para entender el concepto.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>Ignite</td>
+            <td>Fácil</td>
+            <td>Máquina con componente web donde se ve bien el flujo desde la web hasta la explotación.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>Blog</td>
+            <td>Fácil</td>
+            <td>Ideal para practicar enumeración web, paneles de login y pruebas con Burp.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>ColddBox: Easy</td>
+            <td>Fácil</td>
+            <td>Laboratorio orientado a WordPress con vector web claro, muy útil para ver patrones repetidos.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- MÓDULO 5 -->
+    <section class="section" id="modulo-5">
+      <h2>Laboratorios – Módulo 5: Explotación de Servicios</h2>
+      <p class="text-muted">
+        Objetivo: enlazar enumeración + búsqueda de vulnerabilidad + explotación (a menudo con Metasploit).
+      </p>
+
+      <table class="labs-table">
+        <thead>
+          <tr>
+            <th>Plataforma</th>
+            <th>Lab / Máquina</th>
+            <th>Dificultad aproximada</th>
+            <th>¿Por qué aquí?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>Blue</td>
+            <td>Fácil</td>
+            <td>Clásico para aprender a usar Metasploit contra EternalBlue. Muy alineado con el espíritu del examen.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>Shocker</td>
+            <td>Fácil</td>
+            <td>Combina enumeración de servicios con explotación directa de una vulnerabilidad conocida.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-htb">HackTheBox</span></td>
+            <td>Validation</td>
+            <td>Fácil</td>
+            <td>Buena práctica de cadena completa: reconocimiento, enumeración, explotación y post-ex plotación ligera.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-htb">HackTheBox</span></td>
+            <td>Return</td>
+            <td>Fácil</td>
+            <td>Muy útil para ver explotación en entorno Windows con un flujo bastante claro.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- MÓDULO 6 -->
+    <section class="section" id="modulo-6">
+      <h2>Laboratorios – Módulo 6: Escalada de Privilegios</h2>
+      <p class="text-muted">
+        Objetivo: practicar distintas formas de ir de un usuario normal a administrador/root, tanto en Linux como en Windows.
+      </p>
+
+      <table class="labs-table">
+        <thead>
+          <tr>
+            <th>Plataforma</th>
+            <th>Lab / Máquina</th>
+            <th>Dificultad aproximada</th>
+            <th>¿Por qué aquí?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>Linux PrivEsc</td>
+            <td>Intermedia</td>
+            <td>Recorre muchos vectores de escalada en Linux con ejemplos claros. Perfecto para construir tu checklist.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>Windows PrivEsc</td>
+            <td>Intermedia</td>
+            <td>Lo mismo pero en Windows: servicios, permisos mal configurados, etc.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-vh">VulnHub</span></td>
+            <td>Symfonos 1</td>
+            <td>Fácil–Intermedia</td>
+            <td>Máquina muy buena para ver un flujo completo con escalada incluida.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-vh">VulnHub</span></td>
+            <td>Dark Hole 1 / Dark Hole 2</td>
+            <td>Intermedia</td>
+            <td>Te obligan a pensar un poco más las rutas de escalada y a no depender solo de un script automático.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- MÓDULO 7 -->
+    <section class="section" id="modulo-7">
+      <h2>Laboratorios – Módulo 7: Pivoting y Redes Internas</h2>
+      <p class="text-muted">
+        Objetivo: entender de verdad lo que pasa cuando hay más de una máquina detrás de tu objetivo y practicar 
+        el acceso a redes internas.
+      </p>
+
+      <table class="labs-table">
+        <thead>
+          <tr>
+            <th>Plataforma</th>
+            <th>Lab / Máquina</th>
+            <th>Dificultad aproximada</th>
+            <th>¿Por qué aquí?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>Pivoting</td>
+            <td>Intermedia</td>
+            <td>Laboratorio diseñado para practicar túneles, port forwarding y acceso a una red interna.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-thm">TryHackMe</span></td>
+            <td>VulnNet: Internal</td>
+            <td>Intermedia</td>
+            <td>Perfecto para ver cómo encajan enumeración, explotación y pivoting en un mismo entorno.</td>
+          </tr>
+          <tr>
+            <td><span class="labs-tag tag-htb">HackTheBox</span></td>
+            <td>Goodgames</td>
+            <td>Intermedia</td>
+            <td>Máquina algo más larga, ideal si quieres practicar un escenario que se parece más a un mini-entorno real.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- CTA final -->
+    <section class="section cta-section">
+      <div class="cta-box">
+        <h2>Cómo usar estos laboratorios</h2>
+        <p>
+          Mi recomendación es sencilla: al terminar los apuntes de un módulo en la 
+          <a href="ruta.html">Ruta eJPTv2</a>, ven a esta página y elige 2–4 labs de ese módulo. 
+          Cuando te veas cómodo repitiendo el proceso sin mirar tantas notas, pasa al siguiente módulo.
+        </p>
+        <a href="ruta.html#modulo-0" class="btn primary">Volver a la ruta por módulos</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> RRV · Ruta eJPTv2</p>
+      <p class="footer-note">
+        Basado en práctica real y labs. No afiliado oficialmente con INE / eLearnSecurity.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

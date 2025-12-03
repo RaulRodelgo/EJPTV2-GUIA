@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Ruta eJPTv2 en español · Apuntes por módulos · RRV</title>
+  <meta name="description" content="Ruta estructurada por módulos para preparar el eJPTv2: apuntes, comandos y metodología práctica en español por RRV." />
+
+  <meta name="author" content="RRV" />
+  <meta name="robots" content="index, follow" />
+  <meta name="language" content="es" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="RRV · Ruta eJPTv2" />
+  <meta property="og:title" content="Ruta eJPTv2 en español · Apuntes por módulos" />
+  <meta property="og:description" content="Módulos M0–M8 con apuntes claros, comandos y checklist para preparar el eJPTv2 paso a paso." />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ruta eJPTv2 en español · Apuntes por módulos" />
+  <meta name="twitter:description" content="Sigue la ruta por módulos de RRV para preparar el eJPTv2 con apuntes y comandos en español." />
+<link rel="icon" type="image/png" href="Logo.PNG" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Estilos para bloques de código */
+    pre {
+      background: rgba(15, 23, 42, 0.8);
+      border-left: 3px solid #3b82f6;
+      padding: 1rem;
+      overflow-x: auto;
+      border-radius: 4px;
+      font-size: 0.9rem;
+    }
+    code {
+      color: #e5e7eb;
+      font-family: 'Courier New', monospace;
+    }
+    .command-block {
+      margin: 1rem 0;
+    }
+    .command-block strong {
+      color: #60a5fa;
+    }
+  </style>
+</head>
+<body>
+  <header class="main-header">
+    <div class="container header-content">
+      <div class="logo">
+        <a href="index.html">RRV<span class="logo-highlight">/eJPT</span></a>
+      </div>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="ruta.html" class="active">Ruta eJPTv2</a></li>
+          <li><a href="laboratorios.html">Laboratorios</a></li>
+          <li><a href="guia-examen.html">Guía de Examen</a></li>
+          <li><a href="sobre-mi.html">Sobre mí</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content container">
+    <!-- Intro general -->
+    <section class="section">
+      <h1>Ruta eJPTv2 – Apuntes en español</h1>
+      <p class="text-muted">
+        Esta es la ruta completa que yo seguí para preparar el eJPTv2. Está organizada en 9 módulos (del 0 al 8),
+        cada uno con sus objetivos, apuntes clave, comandos y mi metodología personal. La idea es que la sigas en orden,
+        pero si ya tienes experiencia, puedes saltar directamente al módulo que necesites reforzar.
+      </p>
+    </section>
+
+    <!-- Índice rápido -->
+    <section class="section">
+      <h2>Índice de módulos</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <h3><a href="#modulo-0">Módulo 0</a></h3>
+          <p>Introducción al eJPTv2 y Metodología</p>
+        </article>
+        <article class="card">
+          <h3><a href="#modulo-1">Módulo 1</a></h3>
+          <p>Fundamentos de Redes y Sistemas</p>
+        </article>
+        <article class="card">
+          <h3><a href="#modulo-2">Módulo 2</a></h3>
+          <p>Reconocimiento y Escaneo con Nmap</p>
+        </article>
+        <article class="card">
+          <h3><a href="#modulo-3">Módulo 3</a></h3>
+          <p>Enumeración de Servicios</p>
+        </article>
+        <article class="card">
+          <h3><a href="#modulo-4">Módulo 4</a></h3>
+          <p>Fundamentos de Hacking Web</p>
+        </article>
+        <article class="card">
+          <h3><a href="#modulo-5">Módulo 5</a></h3>
+          <p>Explotación de Servicios y Sistemas</p>
+        </article>
+        <article class="card">
+          <h3><a href="#modulo-6">Módulo 6</a></h3>
+          <p>Escalada de Privilegios</p>
+        </article>
+        <article class="card">
+          <h3><a href="#modulo-7">Módulo 7</a></h3>
+          <p>Pivoting y Redes Internas</p>
+        </article>
+        <article class="card">
+          <h3><a href="#modulo-8">Módulo 8</a></h3>
+          <p>Estrategia de Examen y Simulacro</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- MÓDULO 0 -->
+    <section class="section" id="modulo-0">
+      <h2>Módulo 0 – Introducción al eJPTv2 y Metodología de Pentesting</h2>
+      
+      <h3>¿De qué va este módulo?</h3>
+      <p>
+        Antes de lanzarte a escanear puertos y explotar servicios, necesitas entender qué es un pentest, cómo se estructura
+        y qué espera el examen de ti. Este módulo es tu base conceptual.
+      </p>
+
+      <h3>Objetivos del módulo</h3>
+      <ul>
+        <li>Entender qué es el eJPTv2 y cómo funciona el examen.</li>
+        <li>Conocer las fases de un pentest: reconocimiento, escaneo, explotación, post-explotación y reporting.</li>
+        <li>Familiarizarte con la metodología que vas a aplicar en todos los labs y en el examen.</li>
+        <li>Preparar tu entorno de trabajo: Kali Linux, herramientas básicas y tu plantilla de notas.</li>
+      </ul>
+
+      <h3>Apuntes clave</h3>
+      <p><strong>¿Qué es un pentest?</strong></p>
+      <p>
+        Un pentest (penetration test) es una evaluación de seguridad autorizada donde simulas un ataque real para identificar
+        vulnerabilidades en sistemas, redes o aplicaciones. No es lo mismo que un CTF: aquí no buscas solo una flag, sino
+        entender todo el entorno y documentar cada hallazgo.
+      </p>
+
+      <p><strong>Fases de un pentest</strong></p>
+      <ol>
+        <li><strong>Reconocimiento:</strong> Recopilar información sobre el objetivo (IPs, dominios, tecnologías, etc.).</li>
+        <li><strong>Escaneo:</strong> Identificar puertos abiertos, servicios activos y posibles vectores de entrada.</li>
+        <li><strong>Explotación:</strong> Aprovechar vulnerabilidades para obtener acceso inicial.</li>
+        <li><strong>Post-explotación:</strong> Escalar privilegios, moverse lateralmente, recopilar información sensible.</li>
+        <li><strong>Reporting:</strong> Documentar todo lo encontrado de forma clara y estructurada.</li>
+      </ol>
+
+      <p><strong>Mi metodología personal</strong></p>
+      <p>
+        Yo siempre empiezo igual: escaneo completo de puertos, enumeración exhaustiva de cada servicio encontrado, búsqueda
+        de versiones vulnerables y, solo después, paso a la explotación. Anoto absolutamente todo en mi plantilla de notas
+        (que podrás descargar más adelante) para no perderme y poder volver atrás si algo falla.
+      </p>
+
+      <h3>Checklist rápida</h3>
+      <ul>
+        <li>✅ Entiendo qué es un pentest y sus fases.</li>
+        <li>✅ Tengo Kali Linux instalado y actualizado.</li>
+        <li>✅ He preparado mi plantilla de notas para documentar labs.</li>
+        <li>✅ Conozco las herramientas básicas que voy a usar (Nmap, Gobuster, Metasploit, Burp Suite, etc.).</li>
+      </ul>
+    </section>
+
+    <!-- MÓDULO 1 -->
+    <section class="section" id="modulo-1">
+      <h2>Módulo 1 – Fundamentos de Redes y Sistemas</h2>
+      
+      <h3>¿De qué va este módulo?</h3>
+      <p>
+        Aquí construyes la base técnica: entender cómo funcionan las redes, qué es una IP, qué son los puertos, cómo se
+        comunican los sistemas y cómo moverte por Linux y Windows sin perderte.
+      </p>
+
+      <h3>Objetivos del módulo</h3>
+      <ul>
+        <li>Entender el modelo TCP/IP y cómo se comunican los dispositivos en una red.</li>
+        <li>Conocer los puertos más comunes y qué servicios suelen correr en ellos.</li>
+        <li>Familiarizarte con la terminal de Linux y los comandos básicos de navegación y gestión de archivos.</li>
+        <li>Conocer el entorno de Windows: usuarios, permisos, servicios y herramientas básicas.</li>
+      </ul>
+
+      <h3>Apuntes clave</h3>
+
+      <h4>Descubrimiento de hosts</h4>
+      <p>Antes de atacar, necesitas saber qué máquinas están activas en la red.</p>
+
+      <div class="command-block">
+        <p><strong>fping</strong> – Escaneo rápido de hosts activos:</p>
+        <pre><code>fping -a -g {Rango de IP}</code></pre>
+        <ul>
+          <li><code>-a</code>: Muestra solo las IPs activas.</li>
+          <li><code>-g</code>: Especifica que vamos a escanear un rango de IPs.</li>
+        </ul>
+      </div>
+
+      <div class="command-block">
+        <p><strong>nmap</strong> – Escaneo de ping:</p>
+        <pre><code>nmap -sn {Rango de IP}</code></pre>
+        <ul>
+          <li><code>-sn</code>: Realiza un escaneo de ping (sin escaneo de puertos).</li>
+        </ul>
+      </div>
+
+      <div class="command-block">
+        <p><strong>netdiscover</strong> – Descubrimiento de hosts en la red local:</p>
+        <pre><code>netdiscover -r {Rango de IP}</code></pre>
+        <ul>
+          <li><code>-r</code>: Especifica el rango de IPs a escanear.</li>
+        </ul>
+      </div>
+
+      <h4>IP Routing (Acceder a otra IP a la que no tengamos accesibilidad)</h4>
+      <p>A veces necesitas acceder a una red interna desde tu máquina de ataque.</p>
+
+      <div class="command-block">
+        <p><strong>Ver las redes a las que tenemos acceso:</strong></p>
+        <pre><code>route</code></pre>
+      </div>
+
+      <div class="command-block">
+        <p><strong>Añadir una ruta estática:</strong></p>
+        <pre><code>ip route add "IP descubierta" via "gateway"</code></pre>
+      </div>
+
+      <h3>Checklist rápida</h3>
+      <ul>
+        <li>✅ Sé qué es una IP, una máscara de red y un gateway.</li>
+        <li>✅ Conozco los puertos más comunes (21, 22, 80, 443, 445, 3306, etc.).</li>
+        <li>✅ Me muevo con soltura por la terminal de Linux.</li>
+        <li>✅ Entiendo cómo funcionan los permisos en Linux y Windows.</li>
+        <li>✅ He practicado descubrimiento de hosts con fping, nmap y netdiscover.</li>
+      </ul>
+    </section>
+
+    <!-- MÓDULO 2 -->
+    <section class="section" id="modulo-2">
+      <h2>Módulo 2 – Reconocimiento y Escaneo con Nmap</h2>
+      
+      <h3>¿De qué va este módulo?</h3>
+      <p>
+        Nmap es tu herramienta estrella. Aquí aprendes a usarla para descubrir puertos abiertos, identificar servicios,
+        detectar versiones y sistemas operativos, y lanzar scripts de reconocimiento.
+      </p>
+
+      <h3>Objetivos del módulo</h3>
+      <ul>
+        <li>Dominar los tipos de escaneo de Nmap (TCP, SYN, UDP, etc.).</li>
+        <li>Aprender a detectar servicios y versiones.</li>
+        <li>Usar scripts NSE para enumeración avanzada.</li>
+        <li>Interpretar correctamente los resultados de Nmap.</li>
+      </ul>
+
+      <h3>Apuntes clave</h3>
+
+      <h4>Detección de sistema operativo</h4>
+      <div class="command-block">
+        <pre><code>nmap -Pn -O "IP"</code></pre>
+        <ul>
+          <li><code>-Pn</code>: Ignora la detección de host (útil si el host bloquea ICMP).</li>
+          <li><code>-O</code>: Detecta el sistema operativo.</li>
+        </ul>
+      </div>
+
+      <h4>Escaneo rápido de Nmap</h4>
+      <div class="command-block">
+        <pre><code>nmap -sC -sV "IP"</code></pre>
+        <ul>
+          <li><code>-sC</code>: Utiliza scripts básicos de reconocimiento.</li>
+          <li><code>-sV</code>: Detecta versiones de servicios.</li>
+        </ul>
+      </div>
+
+      <h4>Escaneo completo de Nmap</h4>
+      <div class="command-block">
+        <pre><code>nmap -sCV -p- "IP" -oN escaneo_completo.txt</code></pre>
+        <ul>
+          <li><code>-sCV</code>: Combina <code>-sC</code> y <code>-sV</code>.</li>
+          <li><code>-p-</code>: Escanea los 65535 puertos.</li>
+          <li><code>-oN</code>: Guarda el resultado en un archivo de texto.</li>
+        </ul>
+      </div>
+
+      <h4>Comprobación de vulnerabilidades con Nmap</h4>
+      <div class="command-block">
+        <pre><code>nmap --script=servicio-* -p"puerto del servicio" "IP"</code></pre>
+        <p><strong>Ejemplo:</strong></p>
+        <pre><code>nmap --script=ftp-* -p21 "IP"</code></pre>
+      </div>
+
+      <h3>Checklist rápida</h3>
+      <ul>
+        <li>✅ Sé hacer un escaneo completo de puertos con Nmap.</li>
+        <li>✅ Entiendo la diferencia entre <code>-sS</code>, <code>-sT</code> y <code>-sU</code>.</li>
+        <li>✅ Uso <code>-sC</code> y <code>-sV</code> por defecto en mis escaneos.</li>
+        <li>✅ Conozco los scripts NSE más útiles para enumeración.</li>
+      </ul>
+    </section>
+
+    <!-- MÓDULO 3 -->
+    <section class="section" id="modulo-3">
+      <h2>Módulo 3 – Enumeración de Servicios</h2>
+      
+      <h3>¿De qué va este módulo?</h3>
+      <p>
+        Una vez que sabes qué puertos están abiertos, toca enumerar cada servicio en profundidad: SMB, FTP, SSH, HTTP, MySQL, etc.
+        Aquí aprendes qué buscar en cada uno y qué herramientas usar.
+      </p>
+
+      <h3>Objetivos del módulo</h3>
+      <ul>
+        <li>Enumerar servicios comunes: SMB, FTP, SSH, HTTP, MySQL, RDP, etc.</li>
+        <li>Identificar versiones vulnerables y configuraciones inseguras.</li>
+        <li>Recopilar información útil para la fase de explotación.</li>
+      </ul>
+
+      <h3>Apuntes clave</h3>
+
+      <h4>SMB (Server Message Block)</h4>
+      <p>SMB es un protocolo de compartición de archivos muy común en redes Windows.</p>
+
+      <div class="command-block">
+        <p><strong>Comprobación de NULL SESSIONS:</strong></p>
+        <pre><code>smbclient -L "server"
+smbclient \\\\\\\\$ip\\\\recurso</code></pre>
+        <ul>
+          <li><code>-L</code>: Muestra los recursos compartidos.</li>
+        </ul>
+      </div>
+
+      <div class="command-block">
+        <p><strong>Comprobación de vulnerabilidades de SMB:</strong></p>
+        <pre><code>nmap --script=smb-vuln* -p139,445 "ip"</code></pre>
+      </div>
+
+      <h4>MySQL</h4>
+      <p>Si encuentras MySQL abierto, puedes intentar conectarte y enumerar bases de datos.</p>
+
+      <div class="command-block">
+        <p><strong>Conectar a MySQL:</strong></p>
+        <pre><code>mysql --user=root --port=13306 -p -h "ip"</code></pre>
+        <ul>
+          <li><code>-p</code>: Solicita contraseña.</li>
+          <li><code>-h</code>: Especifica el host.</li>
+        </ul>
+      </div>
+
+      <div class="command-block">
+        <p><strong>Comandos básicos dentro de MySQL:</strong></p>
+        <pre><code>SHOW databases;
+SHOW tables FROM "nombre de la bbdd";
+USE "nombre de la bbdd";
+SELECT * FROM table;</code></pre>
+      </div>
+
+      <h3>Checklist rápida</h3>
+      <ul>
+        <li>✅ Sé enumerar SMB con smbclient y enum4linux.</li>
+        <li>✅ Conozco los comandos básicos de FTP y SSH.</li>
+        <li>✅ Sé conectarme a MySQL y enumerar bases de datos.</li>
+        <li>✅ Uso Nmap con scripts específicos para cada servicio.</li>
+      </ul>
+    </section>
+
+    <!-- MÓDULO 4 -->
+    <section class="section" id="modulo-4">
+      <h2>Módulo 4 – Fundamentos de Hacking Web</h2>
+      
+      <h3>¿De qué va este módulo?</h3>
+      <p>
+        Las aplicaciones web son uno de los vectores de entrada más comunes. Aquí aprendes a enumerar directorios,
+        buscar vulnerabilidades web básicas (SQLi, XSS, LFI, RFI) y usar herramientas como Gobuster, Burp Suite y sqlmap.
+      </p>
+
+      <h3>Objetivos del módulo</h3>
+      <ul>
+        <li>Enumerar aplicaciones web: tecnologías, directorios, archivos.</li>
+        <li>Identificar y explotar vulnerabilidades web comunes.</li>
+        <li>Usar Burp Suite para interceptar y modificar peticiones.</li>
+        <li>Automatizar ataques con sqlmap.</li>
+      </ul>
+
+      <h3>Apuntes clave</h3>
+
+      <h4>Recomendaciones para el análisis de aplicaciones web</h4>
+      <ul>
+        <li>Revisa toda la página y el código fuente.</li>
+        <li>Lee cada página, busca emails, usuarios, información sensible.</li>
+        <li>Una vez encontrada la versión del sistema, busca en Google exploits, CVEs, etc.</li>
+        <li>Utiliza <strong>whatweb</strong> o <strong>Wappalyzer</strong> para identificar tecnologías.</li>
+        <li>Realiza descubrimiento de directorios y archivos.</li>
+      </ul>
+
+      <h4>Descubrimiento de directorios con Gobuster</h4>
+      <div class="command-block">
+        <pre><code>gobuster dir -u "ip" -w /usr/share/wordlist.txt -t 30</code></pre>
+        <ul>
+          <li><code>-u</code>: URL o IP a analizar.</li>
+          <li><code>-w</code>: Ruta del diccionario.</li>
+          <li><code>-t</code>: Número de hilos (más hilos = más ruido).</li>
+        </ul>
+      </div>
+
+      <h4>Descubrimiento de archivos con extensiones</h4>
+      <div class="command-block">
+        <pre><code>gobuster dir -u "ip" -w /usr/share/wordlist.txt -t 30 -x .txt,.php,.js</code></pre>
+        <ul>
+          <li><code>-x</code>: Extensiones a buscar.</li>
+        </ul>
+      </div>
+
+      <h4>Inyección SQL automática con sqlmap</h4>
+      <div class="command-block">
+        <pre><code>sqlmap -u &lt;url&gt;
+sqlmap -u &lt;url&gt; -p &lt;parámetro&gt;
+sqlmap -u &lt;url&gt; --tables
+sqlmap -u &lt;url&gt; -D &lt;nombre de la BBDD&gt; -T &lt;Nombre de la tabla&gt; --dump</code></pre>
+      </div>
+
+      <h3>Checklist rápida</h3>
+      <ul>
+        <li>✅ Sé enumerar directorios y archivos con Gobuster.</li>
+        <li>✅ Conozco las vulnerabilidades web más comunes (SQLi, XSS, LFI, RFI).</li>
+        <li>✅ Uso Burp Suite para interceptar y modificar peticiones.</li>
+        <li>✅ He practicado SQLi manual y con sqlmap.</li>
+      </ul>
+    </section>
+
+    <!-- MÓDULO 5 -->
+    <section class="section" id="modulo-5">
+      <h2>Módulo 5 – Explotación de Servicios y Sistemas</h2>
+      
+      <h3>¿De qué va este módulo?</h3>
+      <p>
+        Aquí pasas de la enumeración a la acción: explotar vulnerabilidades para obtener acceso inicial. Aprendes a usar
+        Metasploit, buscar exploits públicos y conseguir shells.
+      </p>
+
+      <h3>Objetivos del módulo</h3>
+      <ul>
+        <li>Buscar y usar exploits públicos (Exploit-DB, GitHub, etc.).</li>
+        <li>Dominar Metasploit: buscar módulos, configurarlos y lanzar exploits.</li>
+        <li>Obtener shells (reverse shell, bind shell, meterpreter).</li>
+        <li>Estabilizar shells y mantener el acceso.</li>
+      </ul>
+
+      <h3>Apuntes clave</h3>
+
+      <h4>Comandos básicos de Metasploit</h4>
+      <p>
+        Metasploit será tu mejor amigo en el eJPTv2. Te recomiendo que lo uses hasta que sepas hacerlo todo con los ojos cerrados.
+      </p>
+
+      <div class="command-block">
+        <pre><code>msfconsole</code></pre>
+        <p>Inicia la consola de Metasploit.</p>
+      </div>
+
+      <div class="command-block">
+        <pre><code>search &lt;término&gt;</code></pre>
+        <p>Busca módulos relacionados con el término (ej: <code>search eternalblue</code>).</p>
+      </div>
+
+      <div class="command-block">
+        <pre><code>use &lt;módulo&gt;</code></pre>
+        <p>Selecciona un módulo para usarlo.</p>
+      </div>
+
+      <div class="command-block">
+        <pre><code>info</code></pre>
+        <p>Muestra información sobre el módulo seleccionado.</p>
+      </div>
+
+      <div class="command-block">
+        <pre><code>show options
+show advanced options</code></pre>
+        <p>Muestra las opciones configurables del módulo.</p>
+      </div>
+
+      <div class="command-block">
+        <pre><code>set RHOST 10.10.10.10
+set LHOST 10.10.14.5
+set payload &lt;payload&gt;</code></pre>
+        <p>Configura las opciones necesarias (IP objetivo, IP local, payload, etc.).</p>
+      </div>
+
+      <div class="command-block">
+        <pre><code>exploit</code></pre>
+        <p>Lanza el exploit.</p>
+      </div>
+
+      <h3>Checklist rápida</h3>
+      <ul>
+        <li>✅ Sé buscar exploits en Exploit-DB y GitHub.</li>
+        <li>✅ Domino los comandos básicos de Metasploit.</li>
+        <li>✅ He practicado obtener shells y estabilizarlas.</li>
+        <li>✅ Conozco la diferencia entre reverse shell y bind shell.</li>
+      </ul>
+    </section>
+
+    <!-- MÓDULO 6 -->
+    <section class="section" id="modulo-6">
+      <h2>Módulo 6 – Escalada de Privilegios</h2>
+      
+      <h3>¿De qué va este módulo?</h3>
+      <p>
+        Conseguir acceso inicial está bien, pero muchas veces necesitas ser root o administrador para completar el objetivo.
+        Aquí aprendes a escalar privilegios en Linux y Windows.
+      </p>
+
+      <h3>Objetivos del módulo</h3>
+      <ul>
+        <li>Identificar vectores de escalada de privilegios en Linux y Windows.</li>
+        <li>Usar herramientas de enumeración automática (LinPEAS, WinPEAS, etc.).</li>
+        <li>Explotar configuraciones inseguras, permisos mal configurados, tareas programadas, etc.</li>
+      </ul>
+
+      <h3>Apuntes clave</h3>
+
+      <h4>Enumeración de permisos sudo</h4>
+      <p>
+        Lo primero que debes hacer al obtener acceso a un sistema es verificar qué comandos puedes ejecutar con sudo.
+      </p>
+
+      <div class="command-block">
+        <pre><code>sudo -l</code></pre>
+        <p>Muestra los comandos que el usuario actual puede ejecutar con sudo.</p>
+      </div>
+
+      <h4>Buscar binarios SUID</h4>
+      <p>
+        Los binarios con el bit SUID activado se ejecutan con los permisos del propietario (normalmente root), lo que puede
+        permitirte escalar privilegios.
+      </p>
+
+      <div class="command-block">
+        <pre><code>find / -perm -4000 -type f 2>/dev/null</code></pre>
+        <p>Busca todos los archivos con permisos SUID en el sistema.</p>
+      </div>
+
+      <h4>Escalar privilegios con sudo + find</h4>
+      <p>
+        Si tienes permisos sudo sobre el comando <code>find</code>, puedes usarlo para ejecutar una shell como root.
+      </p>
+
+      <div class="command-block">
+        <pre><code>sudo find . -exec /bin/bash \; -quit</code></pre>
+        <p>Ejecuta una shell bash con privilegios de root.</p>
+      </div>
+
+      <h4>Escalar privilegios con sudo + vim</h4>
+      <p>
+        Si tienes permisos sudo sobre <code>vim</code>, puedes ejecutar comandos desde dentro del editor.
+      </p>
+
+      <div class="command-block">
+        <pre><code>sudo vim -c ':!/bin/bash'</code></pre>
+        <p>Abre vim y ejecuta una shell bash como root.</p>
+      </div>
+
+      <h4>Verificar que eres root</h4>
+      <p>
+        Después de escalar privilegios, siempre verifica tu usuario actual.
+      </p>
+
+      <div class="command-block">
+        <pre><code>whoami
+id</code></pre>
+        <p><code>whoami</code> muestra el nombre del usuario actual. <code>id</code> muestra el UID, GID y grupos.</p>
+      </div>
+
+      <h4>Buscar flags</h4>
+      <p>
+        Una vez que eres root, busca las flags del sistema.
+      </p>
+
+      <div class="command-block">
+        <pre><code>find / -name "*flag*" 2>/dev/null</code></pre>
+        <p>Busca archivos que contengan "flag" en su nombre.</p>
+      </div>
+
+      <h4>Leer hashes de contraseñas</h4>
+      <p>
+        Si eres root, puedes leer el archivo <code>/etc/shadow</code> que contiene los hashes de las contraseñas de los usuarios.
+      </p>
+
+      <div class="command-block">
+        <pre><code>cat /etc/shadow</code></pre>
+        <p>Muestra los hashes de contraseñas. Puedes intentar crackearlos con John the Ripper o Hashcat.</p>
+      </div>
+
+      <h4>Password Cracking con John the Ripper</h4>
+      <p>
+        A veces encuentras hashes de contraseñas que necesitas crackear para escalar privilegios.
+      </p>
+
+      <div class="command-block">
+        <pre><code>john --wordlist=/usr/share/wordlists/rockyou.txt hash.txt</code></pre>
+        <p>Usa el diccionario rockyou.txt para crackear los hashes del archivo hash.txt.</p>
+      </div>
+
+      <h3>Checklist rápida</h3>
+      <ul>
+        <li>✅ Conozco los vectores de escalada más comunes en Linux (SUID, sudo, cron, etc.).</li>
+        <li>✅ Conozco los vectores de escalada más comunes en Windows (servicios, permisos, tokens, etc.).</li>
+        <li>✅ Uso LinPEAS y WinPEAS para enumeración automática.</li>
+        <li>✅ Sé crackear hashes con John the Ripper y Hashcat.</li>
+        <li>✅ He practicado escalar privilegios con sudo y binarios SUID.</li>
+      </ul>
+    </section>
+
+    <!-- MÓDULO 7 -->
+    <section class="section" id="modulo-7">
+      <h2>Módulo 7 – Pivoting y Redes Internas</h2>
+      
+      <h3>¿De qué va este módulo?</h3>
+      <p>
+        A veces, la máquina que comprometes tiene acceso a otras redes internas. Aquí aprendes a usar esa máquina como
+        punto de pivote para acceder a sistemas que no son directamente alcanzables desde tu máquina de ataque.
+      </p>
+
+      <h3>Objetivos del módulo</h3>
+      <ul>
+        <li>Entender qué es el pivoting y cuándo usarlo.</li>
+        <li>Configurar túneles SSH y port forwarding.</li>
+        <li>Usar herramientas como Chisel, sshuttle y proxychains.</li>
+      </ul>
+
+      <h3>Apuntes clave</h3>
+
+      <h4>Túneles SSH / Port forwarding</h4>
+      <p>
+        El port forwarding se utiliza para redirigir el tráfico de un puerto específico hacia otro desde la misma o una red distinta.
+        Es decir, un túnel SSH nos permite acceder a un puerto que está activo en la máquina víctima.
+      </p>
+
+      <div class="command-block">
+        <p><strong>Ver puertos activos en la máquina víctima:</strong></p>
+        <pre><code>netstat -tuln</code></pre>
+        <ul>
+          <li><code>-t</code>: Muestra las conexiones TCP.</li>
+          <li><code>-u</code>: Muestra las conexiones UDP.</li>
+          <li><code>-l</code>: Muestra los puertos en modo escucha.</li>
+          <li><code>-n</code>: Muestra los números de puerto.</li>
+        </ul>
+      </div>
+
+      <div class="command-block">
+        <p><strong>Crear un túnel SSH (Local Port Forwarding):</strong></p>
+        <pre><code>ssh -L 4545:127.0.0.1:8888 user@"ip_víctima"</code></pre>
+        <p>
+          De esta manera, el puerto 8888 de la máquina víctima (al cual no teníamos acceso directo) estará disponible
+          en nuestra máquina en <code>127.0.0.1:4545</code>.
+        </p>
+      </div>
+
+      <h3>Checklist rápida</h3>
+      <ul>
+        <li>✅ Entiendo qué es el pivoting y cuándo usarlo.</li>
+        <li>✅ Sé configurar túneles SSH con <code>-L</code>, <code>-R</code> y <code>-D</code>.</li>
+        <li>✅ He practicado con Chisel y proxychains.</li>
+        <li>✅ Sé identificar redes internas desde una máquina comprometida.</li>
+      </ul>
+    </section>
+
+    <!-- MÓDULO 8 -->
+    <section class="section" id="modulo-8">
+      <h2>Módulo 8 – Estrategia de Examen y Simulacro</h2>
+      
+      <h3>¿De qué va este módulo?</h3>
+      <p>
+        Ya tienes todas las habilidades técnicas. Ahora toca prepararte mentalmente para el examen: cómo gestionar el tiempo,
+        cómo documentar, qué hacer si te atascas y cómo simular el examen antes del día D.
+      </p>
+
+      <h3>Objetivos del módulo</h3>
+      <ul>
+        <li>Entender el formato del examen y las preguntas dinámicas.</li>
+        <li>Practicar con simulacros completos de 48 horas.</li>
+        <li>Crear tu checklist de examen y tu cheatsheet personal.</li>
+        <li>Aprender a gestionar el estrés y los bloqueos durante el examen.</li>
+      </ul>
+
+      <h3>Apuntes clave</h3>
+
+      <h4>Fuerza bruta con Hydra</h4>
+      <p>
+        Es posible que en algún momento necesites hacer un ataque de fuerza bruta a un servicio, como SSH, FTP, etc.
+      </p>
+
+      <div class="command-block">
+        <pre><code>hydra -L usuarios.txt -P contraseñas.txt "ip" ssh -s 22
+hydra -L usuarios.txt -P contraseñas.txt telnet://"ip"</code></pre>
+        <ul>
+          <li><code>-L</code>: Archivo con posibles usuarios.</li>
+          <li><code>-P</code>: Archivo con posibles contraseñas.</li>
+          <li><code>-s</code>: Puerto destino (ej: 22 para SSH).</li>
+        </ul>
+      </div>
+
+      <h4>Estrategia de examen</h4>
+      <ul>
+        <li><strong>Lee bien las preguntas:</strong> A veces la clave está en entender exactamente qué te piden.</li>
+        <li><strong>Responde las preguntas dinámicas inmediatamente:</strong> Si reinicias la máquina, la respuesta puede cambiar.</li>
+        <li><strong>Haz descansos:</strong> No te quedes atascado más de 1 hora en un mismo punto. Descansa, despeja la mente y vuelve.</li>
+        <li><strong>Documenta todo:</strong> Anota cada comando, cada hallazgo, cada ruta. Te servirá para volver atrás si te pierdes.</li>
+      </ul>
+
+      <h3>Checklist rápida</h3>
+      <ul>
+        <li>✅ He hecho al menos un simulacro completo de 48 horas.</li>
+        <li>✅ Tengo mi cheatsheet personal listo y a mano.</li>
+        <li>✅ Conozco el formato del examen y las preguntas dinámicas.</li>
+        <li>✅ Sé cómo gestionar el tiempo y los bloqueos durante el examen.</li>
+      </ul>
+    </section>
+
+    <!-- CTA final -->
+    <section class="section cta-section">
+      <div class="cta-box">
+        <h2>¿Listo para practicar?</h2>
+        <p>
+          Ahora que tienes la ruta completa, ve a la sección de <strong>Laboratorios</strong> para empezar a practicar
+          cada módulo con máquinas reales.
+        </p>
+        <a href="laboratorios.html" class="btn primary">Ir a Laboratorios</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> RRV · Ruta eJPTv2</p>
+      <p class="footer-note">
+        Basado en práctica real y labs. No afiliado oficialmente con INE / eLearnSecurity.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
